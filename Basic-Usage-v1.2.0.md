@@ -4,12 +4,12 @@ This example shows how you would use CakePHP-Datatables to display data for a si
 * Searching and sorting data
 
 Let's assume we have a users table that looks like this contains:
-*id
-*username
-*email
-*created
-*active
-*password
+* id
+* username
+* email
+* created
+* active
+* password
 
 ## Example 1 - Displaying a basic table
 In the example below we want to display the username, email, and created timestamp.
