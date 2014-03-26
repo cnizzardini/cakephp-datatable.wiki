@@ -1,7 +1,7 @@
-This example shows how you would use CakePHP-Datatables to display data for a single table. This tutorial includes three parts1.
-1. Basic Usage
-2. Modifying data within datatables
-3. Searching and sorting data
+This example shows how you would use CakePHP-Datatables to display data for a single table. This tutorial includes three parts.
+* Basic Usage
+* Modifying data within datatables
+* Searching and sorting data
 
 Let's assume we have a users table that looks like this contains:
 * id
