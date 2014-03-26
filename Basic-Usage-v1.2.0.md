@@ -53,8 +53,8 @@ So our JavaScript will look like this:
 
 ```javascript
 $('#users-table').dataTable({
-    "bProcessing": true.
-    "bServerSide": true.
+    "bProcessing": true,
+    "bServerSide": true,
     "sAjaxSource": "/users/index.json",
     "aoColumns": [
         {mData:"User.username"},
@@ -89,8 +89,8 @@ Our HTML markup remains the same so lets move into the JavaScript:
 
 ```javascript
 $('#users-table').dataTable({
-    "bProcessing": true.
-    "bServerSide": true.
+    "bProcessing": true,
+    "bServerSide": true,
     "sAjaxSource": "/users/index.json",
     "aoColumns": [
         {mData:"User.username"},
