@@ -125,7 +125,7 @@ $('#users-table').dataTable({
 });
 ```
 
-By adding the "r" sDom attribute we've added a search box to datatables. Typing into this search box will automatically call /users/index.json and merge conditions into your default conditions supplied to the CakePHP paginator and return the results back to dataTables. You can also tell it what you don't want to search on and what you don't want to sort on:
+By adding the "r" sDom attribute we've added a search box to datatables. Typing into this search box will automatically call /users/index.json and merge conditions into your default conditions supplied to the CakePHP paginator and return the results back to dataTables. You can also tell it what you don't want to search on and what you don't want to sort on: Let's also tell it we only want to display 20 records per page.
 
 ```javascript
 $('#users-table').dataTable({
@@ -133,6 +133,7 @@ $('#users-table').dataTable({
     "bServerSide": true,
     "sAjaxSource": "/users/index.json",
     "sDom": "fr",
+    "iDisplayLength": 20,
     "aoColumns": [
         {mData:"User.username"},
         {mData:"User.email", bSortable: false},
