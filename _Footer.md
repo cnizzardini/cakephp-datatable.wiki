@@ -1,0 +1,1 @@
+how to calculate sum of at least five figures in a row
